@@ -93,29 +93,10 @@
       letter-spacing: -0.025em;
     }
     h1 em { font-style: italic; }
-    .lead {
-      margin: 20px 0 0;
-      max-width: 470px;
-      font-size: 17px; line-height: 1.55; color: var(--muted);
-    }
-
-    /* ---------- proof ---------- */
-    .proof {
-      margin: 40px 0 0;
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      border: 1px solid var(--line); border-radius: 16px;
-      background: var(--bg);
-      overflow: hidden;
-    }
-    .stat { padding: 18px 16px; }
-    .stat + .stat { border-left: 1px solid var(--line); }
-    .num { font-family: var(--serif); font-size: 34px; line-height: 1; letter-spacing: -0.02em; }
-    .cap { margin-top: 8px; font-size: 12.5px; line-height: 1.4; color: var(--muted); }
-    .brand { display: block; margin-top: 10px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
 
     /* ---------- links ---------- */
     .label {
-      margin: 48px 0 14px;
+      margin: 56px 0 14px;
       display: flex; align-items: center; gap: 12px;
       font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint);
     }
@@ -183,12 +164,6 @@
       .name { white-space: nowrap; }
       .mark { width: 40px; height: 40px; font-size: 18px; }
       .status { font-size: 10.5px; padding: 5px 10px 5px 9px; }
-      .proof { grid-template-columns: 1fr; }
-      .stat { display: grid; grid-template-columns: 76px 1fr; column-gap: 14px; align-items: center; padding: 14px 16px; }
-      .stat + .stat { border-left: 0; border-top: 1px solid var(--line); }
-      .num { font-size: 28px; grid-row: span 2; }
-      .cap { margin-top: 0; }
-      .brand { margin-top: 4px; }
     }
   </style>
 </head>
@@ -206,31 +181,6 @@
     </header>
 
     <h1 class="rise d2">I build the creative systems behind brands <em>scaling</em> on Meta.</h1>
-    <p class="lead rise d2">Dashboards, naming architecture, testing rules and a weekly decision rhythm, so creative spend goes to what actually grows the account.</p>
-
-    <section class="proof rise d3" aria-label="Results">
-      <div class="stat">
-        <div class="num">2&times;</div>
-        <div>
-          <div class="cap">Meta spend in 3–4 months, with better efficiency</div>
-          <span class="brand">IM8 · $400K+/day</span>
-        </div>
-      </div>
-      <div class="stat">
-        <div class="num">0&rarr;8</div>
-        <div>
-          <div class="cap">figures on Meta for a brand-new product</div>
-          <span class="brand">Alpha Lion</span>
-        </div>
-      </div>
-      <div class="stat">
-        <div class="num">#1</div>
-        <div>
-          <div class="cap">weight management product at GNC</div>
-          <span class="brand">Alpha Lion</span>
-        </div>
-      </div>
-    </section>
 
     <div class="label rise d4">Where to find me</div>
 
